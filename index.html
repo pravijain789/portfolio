@@ -169,6 +169,15 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:cen
 .edu-name{font-size:15px;font-weight:700;margin-bottom:4px}
 .edu-degree{font-size:13px;color:var(--muted)}
 .edu-year{font-size:13px;font-weight:700;color:var(--coral);flex-shrink:0}
+.exp-item{background:var(--card);border:1px solid var(--border);border-left:3px solid var(--coral);border-radius:16px;padding:28px 32px;transition:border-color .2s}
+.exp-item:hover{border-color:rgba(34,211,238,.3);border-left-color:var(--coral)}
+.exp-head{display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.exp-role{font-family:'Sora',sans-serif;font-size:18px;font-weight:700;margin-bottom:4px}
+.exp-org{font-size:13.5px;color:var(--muted)}
+.exp-when{font-size:13px;font-weight:700;color:var(--coral);flex-shrink:0}
+.exp-points{list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:20px}
+.exp-points li{position:relative;padding-left:20px;font-size:14px;color:var(--muted);line-height:1.7}
+.exp-points li::before{content:'';position:absolute;left:2px;top:10px;width:6px;height:6px;border-radius:50%;background:var(--coral);box-shadow:0 0 8px var(--coral)}
 
 /* CONTACT */
 .contact-box{background:linear-gradient(135deg,var(--card),var(--card2));border:1px solid var(--border);border-radius:24px;padding:64px 40px;text-align:center;position:relative;overflow:hidden}
@@ -213,11 +222,12 @@ footer{text-align:center;padding:30px 52px;border-top:1px solid var(--border);fo
 <nav>
   <div class="logo"><span class="mark">P</span>Pravi Jain</div>
   <ul class="nav-links">
+    <li><a href="#experience">Experience</a></li>
     <li><a href="#projects">Projects</a></li>
     <li><a href="#education">Education</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
-  <a href="Pravi_Jain_CV.pdf" download class="nav-cta">Download CV ↓</a>
+  <a href="PRAVI_JAIN.pdf" download class="nav-cta">Download CV ↓</a>
 </nav>
 
 <!-- HERO -->
@@ -253,6 +263,27 @@ footer{text-align:center;padding:30px 52px;border-top:1px solid var(--border);fo
   <div class="mq-row"><div class="mq-track right" id="mq2"></div></div>
   <div class="mq-row"><div class="mq-track left"  id="mq3"></div></div>
 </div>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="wrap">
+    <div class="s-wrap">
+      <div class="rv"><p class="s-label">Work</p><h2 class="s-title">Experience</h2></div>
+      <div class="exp-item rv">
+        <div class="exp-head">
+          <div><h3 class="exp-role">Project Intern — Platform Engineering</h3><p class="exp-org">Altimetrik · Bengaluru</p></div>
+          <span class="exp-when">Oct 2026 – Present</span>
+        </div>
+        <ul class="exp-points">
+          <li>Working on the development of a data-driven engineering metrics platform to monitor and analyze project performance.</li>
+          <li>Developing responsive dashboard interfaces using React.js and integrating backend services built with Python and FastAPI.</li>
+          <li>Automating Excel-based data processing and transforming raw project data into actionable insights through interactive visualizations and performance indicators.</li>
+        </ul>
+        <div class="proj-tags" style="margin-bottom:0"><span class="ptag">React.js</span><span class="ptag">Python</span><span class="ptag">FastAPI</span><span class="ptag">Data Visualization</span></div>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- PROJECTS -->
 <section id="projects">
@@ -372,7 +403,7 @@ footer{text-align:center;padding:30px 52px;border-top:1px solid var(--border);fo
     <div class="s-wrap" style="padding-top:0">
       <div class="rv"><p class="s-label">Academic</p><h2 class="s-title">Education</h2></div>
       <div class="edu-list rv">
-        <div class="edu-item"><div><p class="edu-name">BMS Institute of Technology and Management</p><p class="edu-degree">BE — Information Science & Engineering · Bengaluru</p></div><span class="edu-year">2023–2027</span></div>
+        <div class="edu-item"><div><p class="edu-name">BMS Institute of Technology and Management</p><p class="edu-degree">BE — Information Science & Engineering · CGPA 9.45 · Bengaluru</p></div><span class="edu-year">2023–2027</span></div>
         <div class="edu-item"><div><p class="edu-name">St. Mary's Convent Sr. Sec School</p><p class="edu-degree">Class XII · CBSE · 90%</p></div><span class="edu-year">2023</span></div>
         <div class="edu-item"><div><p class="edu-name">Vivekananda Kendra Vidyalaya</p><p class="edu-degree">Class X · CBSE · 94%</p></div><span class="edu-year">2021</span></div>
       </div>
